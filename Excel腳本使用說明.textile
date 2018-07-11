@@ -1,0 +1,12 @@
+
+錯誤層級，依嚴重別:
+
+[INFO]
+[WARNING]
+[ERROR]
+[FATAL ERROR]
+[EXCEPTION]
+
+當發生ERROR以上錯誤時，程式將停止，此時看到command line上的標記編號與錯誤資料的預覽，依據當時分析的類型檢查raw_df或law_df中相對應的列位置，找出錯誤資料源後打開target檔案修正，再重新執行。
+
+
