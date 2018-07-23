@@ -1,1 +1,1 @@
-footer
+Copyright &copy; 2018 Chih-Chen Kao. All rights reserved.
