@@ -1,1 +1,2 @@
-[程式使用說明頁](https://github.com/KaoCC/AutoScript/wiki/%E7%A8%8B%E5%BC%8F%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E%E9%A6%96%E9%A0%81)
+* [程式使用說明頁](https://github.com/KaoCC/AutoScript/wiki/%E7%A8%8B%E5%BC%8F%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E%E9%A6%96%E9%A0%81)
+  * [Excel填表指南](https://github.com/KaoCC/AutoScript/wiki/EXCEL%E7%B5%B1%E8%A8%88%E8%A1%A8%E5%A1%AB%E8%A1%A8%E6%8C%87%E5%8D%97)
