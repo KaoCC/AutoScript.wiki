@@ -1,4 +1,4 @@
-EXCEL解析程式使用方法懶人一句話：先安裝python，下載本程式，點click_me_first，放入target，再點main
+EXCEL解析程式使用方法懶人一句話：先安裝python，下載本程式，點click_me_first，放入target，再點main。
 
 
 <<<<<<<安裝指南>>>>>>>
