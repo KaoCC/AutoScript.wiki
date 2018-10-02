@@ -37,7 +37,7 @@ EXCEL解析程式使用方法懶人一句話：先安裝python，下載本程式
 
 貳、執行main
 * 點選【main.py】
-* 畫面出現cmd黑畫面，欲判讀出現訊息的意義，詳情請見頁籤【Wiki】《Excel腳本輸出訊息意義》：https://github.com/KaoCC/AutoScript/wiki
+* 畫面出現cmd黑畫面，欲判讀出現訊息的意義，詳情請見頁籤【Wiki】《Excel腳本輸出訊息意義》：https://github.com/KaoCC/AutoScript/wiki/Excel%E8%85%B3%E6%9C%AC%E8%BC%B8%E5%87%BA%E8%A8%8A%E6%81%AF%E6%84%8F%E7%BE%A9
 * 依cmd建議內容修正target，並重複點選【main.py】執行到畫面無警示訊息
 
 ----------------------------------------------END--------------------------------------------------
